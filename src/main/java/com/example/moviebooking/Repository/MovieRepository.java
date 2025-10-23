@@ -1,0 +1,11 @@
+package com.example.moviebooking.Repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.moviebooking.entity.Movie;
+
+public interface MovieRepository extends JpaRepository<Movie, Long> {
+	
+	
+
+}
